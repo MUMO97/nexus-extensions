@@ -11,7 +11,7 @@ Nexus is a free tool for Jamf Pro administrators that helps safely audit and man
 - Safe workflow to review what can be deleted before making changes
 - Export reports in CSV, JSON, or HTML
 
-> **Note:** All Pro features have been removed. This version is fully free and intended as a safe EA auditing tool.
+
 
 ## Installation
 
