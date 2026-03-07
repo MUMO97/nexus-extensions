@@ -1,38 +1,71 @@
 # Nexus — Jamf EA Dependency Analyzer (Free Version)
 
-Nexus is a free tool for Jamf Pro administrators that helps safely audit and manage Extension Attributes (EAs) in any Jamf Pro environment.
+Nexus — Jamf EA Dependency Analyzer
 
-## Key Features (Free)
+Project Status: Archived / Binary-only Release
 
-- Connects to Jamf Pro via OAuth2 API (no username/password required)
-- Scans all EAs and shows their status: **Safe to Delete**, **In Use**, **Orphaned**
-- Visualizes dependencies between EAs and Jamf objects
-- Full-text search, filtering, and sorting of EAs
-- Safe workflow to review what can be deleted before making changes
-- Export reports in CSV, JSON, or HTML
+Important Notice
 
+Due to an unrecoverable development environment issue, the original source code and development data for this project were lost. Unfortunately, only the compiled macOS application and this repository metadata remain.
 
+Because the full source code is no longer available, this project can no longer be maintained or distributed as an open-source project.
 
-## Installation
+The repository is therefore being preserved only for archival and reference purposes.
 
-1. Download the latest release from [Releases](../../releases)
-2. Open the `.app` file on macOS
-3. Add your Jamf Pro server using OAuth2 API credentials
-4. Review dependencies and safely identify EAs that can be removed
+What Happened
 
-## Privacy & Security
+During development, the majority of the project's source code and supporting datasets were stored locally and were not fully synchronized to this GitHub repository. A tooling failure during development resulted in the loss of the working source code base.
 
-- No telemetry is collected
-- All data stays local on your Mac
-- No cloud services or third-party servers are involved
+As a consequence:
 
-## License
+The complete source code is no longer available
 
-Free and open-source under [GPL-3.0](LICENSE).  
-All modifications and derivatives must remain open-source.
+The project cannot be rebuilt or updated
 
-## Disclaimer
+Future development cannot continue in its previous form
 
-This is a personal project created independently.  
-It is not affiliated with any employer or organization.  
-It is intended solely for Jamf Pro administrators to audit their own environments.
+Only the compiled macOS application distributed in the Releases section remains functional.
+
+Availability
+
+The latest compiled build can still be downloaded from the Releases section and used as-is.
+
+However:
+
+No further updates are planned
+
+No bug fixes will be provided
+
+No new features will be added
+
+The application should be considered final
+
+Original Project Purpose
+
+Nexus was designed as a lightweight tool for Jamf Pro administrators to analyze and audit Extension Attribute (EA) dependencies across a Jamf environment.
+
+Features included:
+
+Jamf Pro OAuth2 API connection
+
+EA usage detection
+
+Dependency visualization
+
+Safe identification of unused Extension Attributes
+
+Exportable audit reports (CSV, JSON, HTML)
+
+Security & Privacy
+
+The application operates locally and does not send any telemetry or data to external services. All Jamf API interactions occur directly between the application and the configured Jamf Pro server.
+
+Disclaimer
+
+This was a personal project created independently and is not affiliated with any employer, company, or organization.
+
+Use the application at your own discretion.
+
+Future
+
+A full rewrite of Nexus may happen in the future if development resumes, but this repository will not receive further updates.
